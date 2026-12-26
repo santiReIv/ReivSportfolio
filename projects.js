@@ -102,8 +102,8 @@ const PROYECTOS = [
     año: 2026,
     descripcion: "Una o dos frases sobre el trabajo.",
     portada: "assets/culto.jpg",
-    video: "culto.mp4",                  // opcional: link de YouTube/Vimeo
-    galeria: ["culto.mp4"],
+    video: "",                  // opcional: link de YouTube/Vimeo
+    galeria: ["assets/culto.mp4"],
     destacado: false            // true = sale también en la portada grande
 },
   { titulo: "Spot publicitario", categoria: "Video",  año: 2025, descripcion: "", portada: "", galeria: [], destacado: false },
