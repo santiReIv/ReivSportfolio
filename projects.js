@@ -101,10 +101,10 @@ const PROYECTOS = [
     categoria: "3D",            // exactamente: "3D", "Video", "Diseño" o "Foto"
     año: 2024,
     descripcion: "Tim henson guitar made in blender.",
-    portada: "assets/tod.jpg",
+    portada: "assets/culto.jpg",
     galeria: ["assets/tod.jpg"],
-    video: ["assets/vi1.mp4","assets/vi2.mp4"],         
-    destacado: true            // true = sale también en la portada grande
+    video: ["assets/culto.mp4"],         
+    destacado: false           // true = sale también en la portada grande
 },
   { titulo: "Spot publicitario", categoria: "Video",  año: 2025, descripcion: "", portada: "", galeria: [], destacado: false },
   { titulo: "Poster concierto",  categoria: "Diseño", año: 2024, descripcion: "", portada: "", galeria: [], destacado: false },
