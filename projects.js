@@ -101,9 +101,9 @@ const PROYECTOS = [
     categoria: "Diseño",            // exactamente: "3D", "Video", "Diseño" o "Foto"
     año: 2026,
     descripcion: "Una o dos frases sobre el trabajo.",
-    portada: "assets/OCULTO.mp4",
+    portada: "assets/culto.mp4",
     video: "",                  // opcional: link de YouTube/Vimeo
-    galeria: ["OCULTO.mp4"],
+    galeria: ["culto.mp4"],
     destacado: false            // true = sale también en la portada grande
 },
   { titulo: "Spot publicitario", categoria: "Video",  año: 2025, descripcion: "", portada: "", galeria: [], destacado: false },
