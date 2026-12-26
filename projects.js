@@ -97,12 +97,12 @@ const PROYECTOS = [
     destacado: false            // true = sale también en la portada grande
 },
  {
-    titulo: "Guitarra Signature de tim henson",
+    titulo: "Animacion Ficticia para O - C U L T O",
     categoria: "3D",            // exactamente: "3D", "Video", "Diseño" o "Foto"
     año: 2024,
-    descripcion: "Tim henson guitar made in blender.",
+    descripcion: "hecha en After Effects.",
     portada: "assets/culto.jpg",
-    galeria: ["assets/tod.jpg"],
+    galeria: [""],
     video: ["assets/culto.mp4"],         
     destacado: false           // true = sale también en la portada grande
 },
