@@ -101,7 +101,7 @@ const PROYECTOS = [
     categoria: "Diseño",            // exactamente: "3D", "Video", "Diseño" o "Foto"
     año: 2026,
     descripcion: "Una o dos frases sobre el trabajo.",
-    portada: "assets/culto.mp4",
+    portada: "assets/culto.jpg",
     video: "",                  // opcional: link de YouTube/Vimeo
     galeria: ["culto.mp4"],
     destacado: false            // true = sale también en la portada grande
