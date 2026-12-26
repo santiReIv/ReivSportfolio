@@ -96,6 +96,16 @@ const PROYECTOS = [
     galeria: ["assets/JPEG/mi-proyecto-2.jpg", "assets/JPEG/mi-proyecto-3.jpg"],
     destacado: false            // true = sale también en la portada grande
 },
+   {
+    titulo: "Animacion Ficticia para O - C U L T O ",
+    categoria: "Diseño",            // exactamente: "3D", "Video", "Diseño" o "Foto"
+    año: 2026,
+    descripcion: "Una o dos frases sobre el trabajo.",
+    portada: "assets/JPEG/flyer.jpg",
+    video: "",                  // opcional: link de YouTube/Vimeo
+    galeria: ["assets/JPEG/mi-proyecto-2.jpg", "assets/JPEG/mi-proyecto-3.jpg"],
+    destacado: false            // true = sale también en la portada grande
+},
   { titulo: "Spot publicitario", categoria: "Video",  año: 2025, descripcion: "", portada: "", galeria: [], destacado: false },
   { titulo: "Poster concierto",  categoria: "Diseño", año: 2024, descripcion: "", portada: "", galeria: [], destacado: false },
   { titulo: "Retratos",          categoria: "Foto",   año: 2024, descripcion: "", portada: "", galeria: [], destacado: false },
