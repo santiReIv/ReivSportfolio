@@ -102,7 +102,7 @@ const PROYECTOS = [
     año: 2026,
     descripcion: "Animacion hecha en After Effects.",
     portada: "assets/culto.jpg",
-    video: ["assets/OCULTO.mp4"],                  // opcional: link de YouTube/Vimeo
+    video: "assets/OCULTO.mp4",                  // opcional: link de YouTube/Vimeo
     galeria: 
     destacado: false            // true = sale también en la portada grande
 },
