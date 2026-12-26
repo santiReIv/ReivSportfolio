@@ -98,7 +98,7 @@ const PROYECTOS = [
 },
  {
     titulo: "Animacion Ficticia para O - C U L T O",
-    categoria: "Animacion",            // exactamente: "3D", "Video", "Diseño" o "Foto"
+    categoria: "Video",            // exactamente: "3D", "Video", "Diseño" o "Foto"
     año: 2024,
     descripcion: "hecha en After Effects.",
     portada: "assets/culto.jpg",
