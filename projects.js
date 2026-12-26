@@ -100,10 +100,10 @@ const PROYECTOS = [
     titulo: "Animacion Ficticia para O - C U L T O ",
     categoria: "Diseño",            // exactamente: "3D", "Video", "Diseño" o "Foto"
     año: 2026,
-    descripcion: "Una o dos frases sobre el trabajo.",
+    descripcion: "Animacion hecha en After Effects.",
     portada: "assets/culto.jpg",
-    video: "",                  // opcional: link de YouTube/Vimeo
-    galeria: ["assets/OCULTO.mp4"],
+    video: ["assets/OCULTO.mp4"],                  // opcional: link de YouTube/Vimeo
+    galeria: 
     destacado: false            // true = sale también en la portada grande
 },
   { titulo: "Spot publicitario", categoria: "Video",  año: 2025, descripcion: "", portada: "", galeria: [], destacado: false },
